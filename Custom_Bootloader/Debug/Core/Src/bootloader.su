@@ -1,0 +1,9 @@
+../Core/Src/bootloader.c:12:6:Bootloader_programfirmware	24	static
+../Core/Src/bootloader.c:33:6:Bootloader_receivefirmware	24	static
+../Core/Src/bootloader.c:50:10:Bootloader_receiveFirmwaresize	16	static
+../Core/Src/bootloader.c:65:10:Bootloader_readword	16	static
+../Core/Src/bootloader.c:74:9:Bootloader_validatestack	16	static
+../Core/Src/bootloader.c:87:9:Bootloader_validateresethandler	16	static
+../Core/Src/bootloader.c:99:10:Bootloader_receiveCRC	16	static
+../Core/Src/bootloader.c:117:6:Bootloader_JumpToApplication	24	static,ignoring_inline_asm
+../Core/Src/bootloader.c:137:6:Bootloader_command	32	static

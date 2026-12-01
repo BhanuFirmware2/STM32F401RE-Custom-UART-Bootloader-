@@ -1,0 +1,5 @@
+../Core/Src/usart.c:24:6:USART_Init	1
+../Core/Src/usart.c:50:6:USART2_WriteChar	2
+../Core/Src/usart.c:58:6:USART2_ReadChar	2
+../Core/Src/usart.c:66:6:USART2_Writestring	3
+../Core/Src/usart.c:78:6:USART2_WriteHex	2

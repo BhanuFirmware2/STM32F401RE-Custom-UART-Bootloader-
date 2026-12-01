@@ -1,0 +1,4 @@
+../Core/Src/flash.c:17:6:Flash_unlock	4	static
+../Core/Src/flash.c:26:6:Flash_lock	4	static
+../Core/Src/flash.c:31:6:Flash_Eraseapplication	16	static
+../Core/Src/flash.c:49:6:Flash_writeword	16	static
